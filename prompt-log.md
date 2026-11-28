@@ -36,3 +36,15 @@
 **What I need to verify myself:** the source pages (re-pull spot and both rates), the rate-choice rationale, and the FX Lab entry (not done by Claude; see memo section 8).
 
 **Not done by Claude:** commit and push to GitHub (no repository access); FX Lab browser entry; requesting a bank requote.
+
+## Stage 5: Validate and Decision Memo (2026-11-27)
+
+**Tool:** Claude (hand-verification support, decision memo drafting, repo polish). 
+
+**Part 1, fresh run (no coaching).** :
+
+> [Compute all hedge outcomes and recommend a strategy] 
+
+Documents attached: spec v1.1 and market-data memo (2026-11-27). Nothing else. No follow-ups. Raw output: appendix of `analysis/2026-11-27-subsea-inspection-validation-analysis.md`.
+
+**Parts 2 to 4, with Claude.** Gave Claude the Stage 5 instructions, the spec, and the market-data memo. Claude recomputed the figures, drafted the hand-verification table, the decision memo and the retrospective draft, and found six document discrepancies (validation analysis, section 4). I checked every figure and decided what to keep.
